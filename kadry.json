@@ -1825,6 +1825,22 @@
       "provenance": "user-provided",
       "date": "2026-11-26",
       "profile": ""
+    },
+    {
+      "id": "the-art-of-silence",
+      "title": "THE ART OF SILENCE",
+      "category": "Kobieta",
+      "description": "Sztuka milczenia — monochromatyczny portret z intensywnym spojrzeniem, makijażem smoky eye i gestem ciszy.",
+      "tags": "black and white, fine art, beauty, close-up, chiaroscuro, smoky eye, portrait",
+      "prompt": "THE ART OF SILENCE — DARK BEAUTY\n\nULTRA-PHOTOREALISTIC 8K | BLACK & WHITE FINE ART PORTRAIT | DRAMATIC BEAUTY EDITORIAL | CHIAROSCURO | VERTICAL 4:5\n\nIDENTITY — ABSOLUTE PRIORITY\n\nCreate ONE breathtaking, ultra-realistic artistic studio portrait of the adult woman in the uploaded reference photographs.\n\nUse the reference images as the sole authoritative source of her identity. Preserve her recognizable facial features, facial geometry, natural proportions, eye shape, nose, lips, cheekbones, jawline and authentic age.\n\nMaintain her original hair color, length, texture, hairline and natural volume. Allow subtle artistic hairstyling and slightly tousled strands, but never change the original haircut.\n\nRemove eyeglasses, earrings and all visible jewelry.\n\nMAKEUP & ARTISTIC BEAUTY\n\nCreate a sophisticated, dramatic high-fashion beauty look featuring intense black smoky-eye makeup, bold eyeliner and beautifully defined eyelashes, sculpted naturally defined eyebrows, subtly contoured cheekbones, slightly glossy softly parted lips, and luminous skin with authentic texture and refined editorial retouching.\n\nEnhance the woman's natural beauty through professional makeup, lighting and artistic styling without altering her recognizable facial identity.\n\nPOSE & EXPRESSION\n\nAn intimate extreme close-up with a powerful, mysterious, direct gaze into the camera.\n\nThe right index finger rests gently against the lips in a silent “shh” gesture.\n\nThe fingernails must be very short, natural, neatly shaped and unpolished. No artificial nails, extensions or elaborate manicure.\n\nThe hand is partially concealed inside the oversized sleeve of a soft black knitted sweater, creating an intimate and sophisticated atmosphere.\n\nWARDROBE & COMPOSITION\n\nA black textured knitted sweater with long, oversized sleeves. Keep the shoulders mostly covered, allowing only a subtle glimpse of the neckline.\n\nNatural, slightly tousled hair frames the face, with delicate loose strands adding depth and movement.\n\nTight vertical framing, emphasizing the eyes, lips, facial expression and delicate hand gesture.\n\nLIGHTING & ATMOSPHERE\n\nDramatic chiaroscuro studio lighting with one side of the face illuminated by directional light while the opposite side gradually disappears into deep shadows.\n\nPure black background, rich tonal depth, intense contrast, delicate highlights on the skin and individual strands of hair.\n\nThe atmosphere is mysterious, intimate, confident, sophisticated and quietly rebellious.\n\nPHOTOGRAPHIC QUALITY\n\nProfessional high-end fashion photography, cinematic monochrome, luxury beauty editorial, museum-quality fine art, exceptional facial detail, realistic skin texture, subtle analog film grain, razor-sharp eyes, natural depth of field and rich black tones.\n\nThe final image should resemble an exclusive artistic fashion magazine portrait rather than an AI-generated image.",
+      "negativePrompt": "Different facial identity, altered facial geometry, changed haircut, shortened hair, blonde hair unless naturally present in the reference, eyeglasses, earrings, jewelry, long fingernails, artificial nails, distorted fingers, incorrect hand anatomy, excessive bare shoulders, plastic skin, excessive smoothing, artificial facial symmetry, extreme de-aging, generic model face, exaggerated lips, cartoon appearance, CGI, text, watermark, logo.",
+      "referencePhotosRequired": "Wyraźne zdjęcie twarzy; opcjonalnie dodatkowe zdjęcie bez okularów.",
+      "thumbnail": "images/the-art-of-silence.jpg",
+      "status": "published",
+      "source": "Kadr z rozmowy; prompt opracowany wspólnie z użytkowniczką.",
+      "provenance": "user-provided",
+      "date": "2026-12-03",
+      "profile": ""
     }
   ]
 }
