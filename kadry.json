@@ -1841,6 +1841,22 @@
       "provenance": "user-provided",
       "date": "2026-12-03",
       "profile": ""
+    },
+    {
+      "id": "kokieteria-w-czerni-i-bieli",
+      "title": "Kokieteria w czerni i bieli",
+      "category": "Kobieta",
+      "description": "Kokieteryjny portret glamour w czerni i bieli, z burzą loków, okularami i figlarnym pocałunkiem.",
+      "tags": "glamour, black and white, beauty, editorial, curls, portrait",
+      "prompt": "🖤 ULTRA-REALISTIC BLACK & WHITE EDITORIAL GLAMOUR PORTRAIT\n\nUsing my uploaded photographs as the exclusive identity reference, create an ultra-realistic black-and-white editorial beauty portrait, tightly framed from the front, focusing on my face, shoulders and one hand.\n\nIDENTITY PRESERVATION — HIGHEST PRIORITY\n\nPreserve my recognizable real facial identity, natural facial proportions, facial asymmetry, apparent age, eye shape, eyebrows, nose, lips, cheekbones and jawline. Keep my distinctive dark rectangular eyeglasses and natural skin texture. Do not change my face, make me look younger, or replace my appearance with a generic model.\n\nHAIRSTYLE\n\nStyle my natural black hair in a voluminous, slightly messy updo with abundant defined curls and several loose ringlets cascading around my face. Include one long, delicate curl falling down the centre of my face, passing in front of my nose and lips.\n\nEXPRESSION & POSE\n\nGive me a playful, mischievous expression. My eyes are looking upwards and slightly to the side, while my lips are puckered into an exaggerated kiss. One hand gently holds the loose curl beneath my chin.\n\nMAKEUP & NAILS\n\nCreate glamorous editorial makeup with long eyelashes, elegant eyeliner, defined eyebrows and beautifully emphasized, full glossy lips.\n\nMy nails must be SHORT, naturally proportioned, neatly shaped and elegantly manicured. Use a sophisticated glossy black manicure. Absolutely no long nails, extensions or exaggerated pointed nails.\n\nLIGHTING & PHOTOGRAPHY\n\nPure white studio background, soft professional studio lighting, beautiful black-and-white tonal contrast, realistic skin texture, visible natural details, ultra-sharp focus and luxurious high-fashion magazine photography.\n\nFrame the portrait vertically, with my face as the main focal point.\n\nFINAL RESULT\n\nA sophisticated, playful, feminine Hollywood glamour portrait with dramatic curls, expressive eyes and timeless black-and-white elegance.\n\nThe final image must look like a real professional studio photograph, not an illustration or digital painting.",
+      "negativePrompt": "",
+      "referencePhotosRequired": "Wyraźne zdjęcie twarzy w okularach.",
+      "thumbnail": "images/thumbs/kokieteria-w-czerni-i-bieli.webp",
+      "status": "published",
+      "source": "Zdjęcie i prompt dostarczone przez użytkowniczkę.",
+      "provenance": "user-provided",
+      "date": "2026-12-12",
+      "profile": ""
     }
   ]
 }
