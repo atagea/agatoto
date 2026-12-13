@@ -1857,6 +1857,22 @@
       "provenance": "user-provided",
       "date": "2026-12-12",
       "profile": ""
+    },
+    {
+      "id": "monochrome-intimacy",
+      "title": "MONOCHROME INTIMACY",
+      "category": "Kobieta",
+      "description": "Intymny, monochromatyczny portret z wyrazistym spojrzeniem, okularami i dłonią opartą pod brodą.",
+      "tags": "black and white, monochrome, fine art, close-up, portrait, editorial, chiaroscuro",
+      "prompt": "MONOCHROME INTIMACY | BLACK & WHITE EDITORIAL\n\nCreate ONE ultra-realistic black-and-white close-up editorial portrait of the adult woman in the uploaded reference photograph.\n\nIDENTITY — ABSOLUTE PRIORITY\nUse the uploaded photograph as the sole identity reference. Preserve her exact recognizable facial identity, natural face shape, eye shape and spacing, nose, lips, eyebrows, cheekbones, jawline, apparent age, facial asymmetry and natural skin texture, including pores and fine lines. Do not beautify, de-age, reshape or replace her face. Preserve her distinctive dark rectangular eyeglasses with turquoise details if visible in the reference. Keep her natural dark hair color, haircut, length, hairline and texture; allow only naturally tousled styling. No artificial skin smoothing.\n\nCOMPOSITION & POSE\nCreate an intimate, dramatic close-up, with the face positioned toward the right side of the vertical frame. One eye is clearly visible and looking directly into the camera. Dark hair falls naturally across one side of the face and partially frames the forehead. One arm rests gently beneath the chin, with the hand relaxed and fingers naturally positioned. Keep hand anatomy realistic and fingernails short and natural. Expression calm, confident, mysterious and subtly seductive.\n\nMAKEUP & DETAILS\nDefined eyebrows, softly smoky eye makeup, long but believable eyelashes, and natural lips with a subtle sheen. Preserve the subject's natural eye shape and facial proportions. Retain realistic pores, fine lines and natural imperfections.\n\nLIGHTING & PHOTOGRAPHY\nProfessional studio-style soft directional lighting, deep shadows and delicate highlights across the visible eye, cheekbone and nose. Luxurious high-fashion editorial aesthetic, rich blacks, nuanced gray tones and luminous but realistic skin. Extreme close-up, 85mm portrait-lens aesthetic, shallow depth of field, exceptionally sharp focus on the visible eye and softly detailed hair.\n\nFINAL\nPure black and white. Cinematic, mysterious, intimate and feminine. Ultra-realistic professional photography, high contrast, fine detail, subtle film grain. The result must look like a genuine luxury magazine portrait, not an illustration or digitally altered face. No text, logo or watermark.",
+      "negativePrompt": "different identity, altered facial geometry, changed nose or lips, changed eye shape, changed haircut or hair color, removed or redesigned glasses, beautification, de-aging, plastic skin, excessive smoothing, artificial symmetry, exaggerated eyelashes, long nails, distorted hands, extra fingers, color image, CGI, illustration, text, logo, watermark",
+      "referencePhotosRequired": "Wyraźne zdjęcie twarzy w okularach; opcjonalnie dodatkowe ujęcie bez okularów.",
+      "thumbnail": "images/thumbs/monochrome-intimacy.webp",
+      "status": "published",
+      "source": "Kadr i koncepcja dostarczone przez użytkowniczkę w rozmowie.",
+      "provenance": "user-provided",
+      "date": "2026-12-13",
+      "profile": ""
     }
   ]
 }
