@@ -1873,6 +1873,22 @@
       "provenance": "user-provided",
       "date": "2026-12-13",
       "profile": ""
+    },
+    {
+      "id": "low-angle-woman-and-dog",
+      "title": "LOW ANGLE · Woman & Dog",
+      "category": "Kobieta",
+      "description": "Filmowy portret kobiety z psem z ekstremalnie niskiej perspektywy, z wyciągniętą łapą, masywnymi butami i spektakularnymi promieniami słońca.",
+      "tags": "portrait, dog, pets, low angle, cinematic, editorial, outdoor, color, black and white",
+      "prompt": "ULTRA-PHOTOREALISTIC CINEMATIC PORTRAIT — WOMAN & HER DOG | DRAMATIC LOW-ANGLE PERSPECTIVE\n\nIDENTITY PRESERVATION — HIGHEST PRIORITY\nUse the uploaded reference photographs as the exclusive identity references for both the adult woman and her dog. Preserve the woman's recognizable facial identity, natural age, facial geometry, asymmetry, eye shape, eyebrows, nose, lips, jawline, authentic skin texture, original eyeglasses and natural eye color. Maintain authentic body proportions, including her naturally fuller bust. Do not slim, de-age, beautify or reshape her face or body.\n\nHAIR — STRICT PRESERVATION\nPreserve the original natural hair color, shoulder-length hairstyle, natural parting, texture, volume and softly curved ends as shown in the reference photographs. Do not change the hair color, length or haircut. No blonde hair unless naturally present in the reference, no short bob or extensions.\n\nCAMERA ANGLE & COMPOSITION\nExtreme worm's-eye perspective, camera directly on the ground pointing upward, powerful wide-angle foreshortening. The woman stands confidently above the camera, looking down into the lens with a subtle, self-assured smile. One combat boot extends toward the camera, its oversized detailed sole dominating the lower-left foreground.\n\nOUTFIT & ACCESSORIES\nFitted black long-sleeved top naturally following her authentic figure, delicate minimalist necklace, heavily distressed blue jeans with large rips and rolled-up cuffs, black leather lace-up combat boots with thick textured soles, short natural fingernails and her original eyeglasses.\n\nDOG — STRICT IDENTITY PRESERVATION\nUse the uploaded photographs of the actual dog as the sole reference. Preserve its recognizable muscular build, broad head, distinctive muzzle, natural ear shape, short coat, original coat color, facial markings, eye color and chest markings. Do not substitute a different breed. The dog stands or sits beside the woman on the right, looking curiously into the camera, with one front paw extended toward the lens and its pads clearly visible and enlarged by perspective. Maintain realistic anatomy.\n\nLIGHTING & COLOR\nDramatic cloud-filled blue sky, intense golden sunlight and a spectacular sunburst behind the subjects, deep shadows, bright rim lighting and realistic highlights on hair, fur, denim and leather. Natural skin tones, authentic animal coat colors and green grass. Use cinematic full-color grading, rich contrast and a luxurious high-gloss editorial finish. For a monochrome alternative, render the entire scene in pure black and white without color accents.\n\nPHOTOGRAPHIC QUALITY\nUltra-sharp professional wide-angle fashion photography, realistic skin and fur textures, cinematic realism, HDR, 8K aesthetic, vertical 9:16 composition. No text, logos or watermarks.",
+      "negativePrompt": "altered identity, changed haircut or hair color, reduced bust, altered body proportions, different dog breed, altered markings, cropped ears, distorted paws, extra limbs, extra fingers, plastic skin, excessive smoothing, cartoon, CGI, text, watermark",
+      "referencePhotosRequired": "Zdjęcie twarzy i fryzury osoby oraz wyraźne zdjęcie psa; opcjonalnie zdjęcie sylwetki.",
+      "thumbnail": "images/thumbs/low-angle-woman-and-dog.webp",
+      "status": "published",
+      "source": "Kadr i prompt opracowane wspólnie z użytkowniczką.",
+      "provenance": "user-provided",
+      "date": "2026-12-14",
+      "profile": ""
     }
   ]
 }
