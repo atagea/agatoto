@@ -1825,6 +1825,38 @@
       "provenance": "user-provided",
       "date": "2026-12-14",
       "profile": ""
+    },
+    {
+      "id": "noir-obsession",
+      "title": "NOIR OBSESSION",
+      "category": "Kobieta",
+      "description": "Ciemny czarno-biały portret noir, mocny światłocień i spokojna pewność siebie.",
+      "tags": "black and white, monochrome, editorial, fine art, noir, okulary",
+      "prompt": "Use the uploaded reference photo as the exact identity reference. Preserve the woman's recognizable facial features, face shape, eyes, nose, lips and natural proportions exactly; do not beautify, slim, rejuvenate or redesign her face. Keep her dark hair exactly as in the reference — same length, colour and natural fall; in black and white it must read dark grey to black, clearly darker than her skin, never pale or silvery. Keep her glasses exactly as in the reference, eyes clearly visible through the lenses, no reflections hiding the eyes.\n\nUltra-photorealistic black-and-white editorial portrait, vertical 4:5, intense close-up to chest-up framing, shot on 85mm with shallow depth of field and razor-sharp focus on the eyes. Dark noir high-fashion mood, seamless charcoal-black background, clean minimal framing. Dramatic chiaroscuro side lighting: one side of the face sculpted by silver-white highlights, the other falling into deep rich shadow, with a subtle rim light separating her dark hair and shoulders from the nearly black background so the hair never merges into it.\n\nExpression: calm, confident and mysterious, a hint of a warm, slightly mischievous smile, direct eye contact into the lens, natural asymmetry. Styling: simple contemporary black outfit, no unnecessary accessories. Strict monochrome only — no colour, sepia or warm undertones. Realistic skin texture with visible pores and natural imperfections, subtle analog film grain, no plastic skin, no excessive retouching, no illustration or CGI look, no text, no signature, no logos.",
+      "negativePrompt": "no watermark, no text, no logo, no signature, no extra fingers, no plastic skin, no airbrushed beauty filter, no cartoon, no illustration, no CGI, no altered identity, no distorted eyes, no changed hairstyle, no pale or silvery hair, no hair merging into the background, no removed glasses, no colour, no sepia",
+      "referencePhotosRequired": "Wyraźne zdjęcie twarzy w okularach.",
+      "thumbnail": "images/noir-obsession.webp",
+      "status": "published",
+      "source": "Prompt z zapisanych na Facebooku, dopasowany do stylu kadrów i zatwierdzony przez użytkowniczkę 2026-12-20.",
+      "provenance": "user_supplied_adapted",
+      "date": "2026-12-20",
+      "profile": ""
+    },
+    {
+      "id": "red-curtain",
+      "title": "RED CURTAIN",
+      "category": "Kobieta",
+      "description": "Portret przy czerwonych, półprzezroczystych zasłonach, ciepłe światło zachodzącego słońca i miękki światłocień na twarzy.",
+      "tags": "editorial, fine art, red, chiaroscuro, okulary, golden hour",
+      "prompt": "Use the uploaded reference photo as the exact identity reference. Preserve the woman's recognizable facial features, face shape, eyes, nose, lips and natural proportions exactly; do not beautify, slim, rejuvenate or redesign her face. Keep her dark hair exactly as in the reference — same length, colour and natural fall, no fringe added, no hairstyle change. Keep her glasses exactly as in the reference, eyes clearly visible through the lenses, no reflections hiding the eyes.\n\nUltra-photorealistic colour editorial portrait, vertical 4:5, shot on 85mm with shallow depth of field. Intimate close framing of face and shoulders, standing, head tilted very slightly, collarbone and neck naturally visible. She is framed on both sides by vibrant red translucent curtains, like a natural window frame, filling the edges of the image. Warm golden-hour side light from above, soft chiaroscuro modelling the face, a gentle diagonal shadow falling across one cheek and part of the torso — soft-edged, never covering the eyes. Golden and toasted tones against saturated red fabric, subtle analog film grain, cinematic fine-art mood.\n\nExpression: calm and confident, a sweet, warm, slightly mischievous smile, eyes looking directly into the lens. Makeup soft and photographic, not glamour-retouched: delicate smoky eyeliner, defined lashes, diffuse blush high on the cheekbones, warm-nude matte lips. Outfit: plain black thin-strap top with a straight, minimalist neckline, shoulders and collarbone uncovered. Realistic skin texture with visible pores and natural imperfections, sharp focus on the eyes, no plastic skin, no beauty filter.",
+      "negativePrompt": "no watermark, no text, no logo, no extra fingers, no plastic skin, no airbrushed beauty filter, no cartoon, no illustration, no CGI, no altered identity, no distorted eyes, no changed hairstyle, no fringe, no removed glasses, no shadow covering the eyes, no exaggerated expression",
+      "referencePhotosRequired": "Wyraźne zdjęcie twarzy w okularach.",
+      "thumbnail": "images/red-curtain.webp",
+      "status": "published",
+      "source": "Prompt z zapisanych na Facebooku, dopasowany do stylu kadrów i zatwierdzony przez użytkowniczkę 2026-12-20.",
+      "provenance": "user_supplied_adapted",
+      "date": "2026-12-20",
+      "profile": ""
     }
   ]
 }
