@@ -1857,6 +1857,22 @@
       "provenance": "user_supplied_adapted",
       "date": "2026-12-20",
       "profile": ""
+    },
+    {
+      "id": "playful-luxury-beauty-editorial",
+      "title": "PLAYFUL LUXURY BEAUTY EDITORIAL",
+      "category": "Kobieta",
+      "description": "Zaczepny beauty editorial w bubblegum pink: różowa czapka z lotosem, mrugnięcie, buziak i palce na policzkach.",
+      "tags": "beauty editorial, bubblegum pink, playful, glam, okulary, close-up",
+      "prompt": "PLAYFUL LUXURY BEAUTY EDITORIAL — STRICT IDENTITY PRESERVATION\n\nPlayful luxury beauty editorial, cheeky feminine energy, flirtatious attitude and juicy bubblegum-pink aesthetics. A spontaneous kiss caught on camera.\n\nSTRICT FACE IDENTITY LOCK\n@Image1 exclusively defines facial identity. Preserve the face 1:1, exact facial geometry, individual features, real age, natural proportions and asymmetry. Eye shape and color, hair color, roots, tonal transitions and length strictly from @Image1. Maximum recognizable likeness regardless of expression, makeup or lighting. No facial reshaping, rejuvenation or identity drift.\nPreserve the original dark cat-eye eyeglasses from the reference photograph, including their shape, proportions, distinctive frame details and pale teal temple arms.\n\nPOSE & COMPOSITION\nVertical 9:16 extreme close-up, face dominating the frame, hat and hands partially cropped. Head playfully tilted toward frame left. Eye on frame right squeezed shut in a cheeky wink, the other looking directly into the lens with a mischievous sparkle.\nExpressive puckered kiss, naturally animated cheeks. Both index fingers enter horizontally from opposite sides, gently pressing the cheeks at slightly different heights. Short, naturally shaped nails with glossy candy-pink polish.\n\nHAIR & ACCESSORIES\nSilky, gently smoothed hair framing the face, natural movement and healthy shine. Preserve the original hair color, length, hairstyle and natural density from @Image1.\nSaturated bubblegum-pink ribbed knit beanie with a small black fabric patch featuring a minimalist embroidered golden lotus flower. Generic decorative emblem, no lettering, no commercial branding, no recognizable brand logos. Matching hot-pink knit sweater.\nLuxurious polished gold hoop earrings and fine gold rings.\nAbsolutely no nose piercing, no septum ring and no facial jewelry.\n\nMAKEUP\nExpressive professional glam makeup: defined brows, exceptionally long, thick, dramatically curled black lashes, soft smoky eyeliner, vibrant rosy blush and richly pigmented glossy rose-pink lips.\nPreserve individual lip anatomy. Living brown eye with moist catchlight and realistic iris depth.\n\nSKIN & TEXTURE\nBeautifully maintained skin with a delicate golden-peach glow on the natural skin tone, natural satin finish, fine microtexture and realistic expression creases. Selective luminous highlights on cheeks, nose and lips, without exaggerated pores.\nPreserve natural age and authentic skin texture. No artificial smoothing or excessive beauty retouching.\n\nLIGHTING & PHOTOGRAPHIC STYLE\nWarm directional frontal light with subtle lateral shadows, muted light-gray background, saturated pink accents and rich warm skin tones.\nAuthentic close-range beauty photography, spontaneous asymmetry, lively facial expression and minimal editorial retouching. Ultra-photorealistic, high-end editorial photography, exceptional detail, 8K quality.",
+      "negativePrompt": "No nose piercing, no septum ring, no facial jewelry, no commercial logos, no brand names, no lettering on the beanie, no long nails, no altered hair color or length, no removed eyeglasses, no rectangular eyeglasses, no facial reconstruction, no rejuvenation, no artificial facial symmetry, no washed-out colors, no flat catalog lighting, no plastic skin or frozen AI expression.",
+      "referencePhotosRequired": "Wyraźne zdjęcie twarzy w okularach.",
+      "thumbnail": "images/playful-luxury-beauty-editorial.webp",
+      "status": "published",
+      "source": "Prompt dostarczony przez użytkowniczkę, wersja 2 zatwierdzona przez nią 2026-12-20.",
+      "provenance": "user_supplied_adapted",
+      "date": "2026-12-20",
+      "profile": ""
     }
   ]
 }
